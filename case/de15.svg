@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="de15.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="5.7513468"
+     inkscape:cx="142.5753"
+     inkscape:cy="185.43483"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <sodipodi:guide
+       position="105.13548,251.97911"
+       orientation="0,-1"
+       id="guide1"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="rect2"
+       style="fill:none;stroke:#ff0000;stroke-width:0.264583;stroke-linecap:round"
+       d="m 48.108219,39.230625 23.310383,0 c 0.756898,0 1.231455,0.621442 1.366241,1.366241 l 1.577683,8.717915 c 0.134786,0.744799 -0.609343,1.366241 -1.366241,1.366241 l -26.319366,0 c -0.756897,0 -1.488865,-0.619343 -1.36624,-1.366241 l 1.4313,-8.717915 c 0.122625,-0.746898 0.609343,-1.366241 1.36624,-1.366241 z"
+       sodipodi:nodetypes="sssssssss" />
+    <circle
+       style="fill:none;stroke:#ff0000;stroke-width:0.264583;stroke-linecap:round"
+       id="path1"
+       cx="42.387825"
+       cy="45.012226"
+       r="1.4927086" />
+    <circle
+       style="fill:none;stroke:#ff0000;stroke-width:0.264583;stroke-linecap:round"
+       id="path1-8"
+       cx="77.038185"
+       cy="45.012226"
+       r="1.4927086" />
+  </g>
+</svg>
